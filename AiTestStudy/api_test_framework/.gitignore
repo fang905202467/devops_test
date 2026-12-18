@@ -1,0 +1,7 @@
+logs/
+reports/
+__pycache__/
+.pytest_cache/
+.allure/
+*.pyc
+.env

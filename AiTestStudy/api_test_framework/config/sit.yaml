@@ -1,0 +1,15 @@
+env: sit
+base_url: https://omssit.jusdaglobal.com
+timeout: 120
+retry:
+  times: 2
+  interval: 3
+
+oms:
+  transfer_path: /oms/transfer/pre
+  default_sender_id: JUSLINK
+  default_receiver_id: IDEAS2
+
+logging:
+  level: INFO
+  file: logs/api_test.log

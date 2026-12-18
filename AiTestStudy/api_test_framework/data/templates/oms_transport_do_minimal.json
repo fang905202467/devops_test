@@ -1,0 +1,245 @@
+{
+    "charset": "",
+    "data": {
+        "orderList": {
+            "orderInfo": [
+                {
+                    "charteredMethod": "SPECIAL",
+                    "consignor": "FKTEST001",
+                    "currency": "",
+                    "customerOrderCode": "TTEST{{$timestamp}}",
+                    "customizedFieldCollection": {
+                        "asnCode": "",
+                        "bLPDocument": "",
+                        "bLPName": "",
+                        "businessWay": "",
+                        "carrierSLA": "",
+                        "costCode": "777777",
+                        "customer": "",
+                        "destinationPort": "",
+                        "incoterms": "",
+                        "notify": "",
+                        "originPort": "",
+                        "paymentType": "",
+                        "shareType": "",
+                        "transCompany": ""
+                    },
+                    "extendFields": {
+                        "extendField": [
+                            {
+                                "fieldName": "beCountByBody",
+                                "fieldValue": "true"
+                            },
+                            {
+                                "fieldName": "productType",
+                                "fieldValue": "NORMAL_CARGO"
+                            },
+                            {
+                                "fieldName": "caseCode",
+                                "fieldValue": "111111"
+                            },
+                            {
+                                "fieldName": "consignorBusinessOrgRefCode",
+                                "fieldValue": "BN2202485"
+                            },
+                            {
+                                "fieldName": "serviceProduct",
+                                "fieldValue": "T00112789"
+                            },
+                            {
+                                "fieldName": "projectRefCode",
+                                "fieldValue": "RYCD001"
+                            },
+                            {
+                                "fieldName": "customerOU",
+                                "fieldValue": "CMOU20000388"
+                            }
+                        ]
+                    },
+                    "loadingMethod": "FTL_FGL",
+                    "logisticType": "ORDINARY",
+                    "vehicleItemList": [
+                        {
+                            "code": "",
+                            "consignor": null,
+                            "conveyanceType": null,
+                            "num": 1,
+                            "orderDate": null,
+                            "spec": "3T_4M2",
+                            "species": "BATTERY_CAR",
+                            "type": "VEHICLE"
+                        }
+                    ],
+                    "mainTransType": "",
+                    "opType": "C",
+                    "orderCreator": "FK",
+                    "orderCreatorMail": "777@163.com",
+                    "orderCreatorTel": "+86-15555555559",
+                    "orderDate": "20260602141056",
+                    "orderDetailList": {
+                        "orderDetail": [
+                            {
+                                "costCode": "9KSZS516",
+                                "countryofOrigin": "",
+                                "currency": "CNY",
+                                "extendFields": {
+                                    "extendField": [
+                                        {
+                                            "fieldName": "balanceBO",
+                                            "fieldValue": "BN2202485"
+                                        },
+                                        {
+                                            "fieldName": "balanceLegalCode",
+                                            "fieldValue": "21"
+                                        },
+                                        {
+                                            "fieldName": "materialSupplier",
+                                            "fieldValue": "4403721588833267713"
+                                        },
+                                        {
+                                            "fieldName": "logisticsCostAttr",
+                                            "fieldValue": "Reimburse-客户付款-客户自付"
+                                        },
+                                        {
+                                            "fieldName": "ginNo",
+                                            "fieldValue": "G111101"
+                                        }
+                                    ]
+                                },
+                                "grossWeight": 21,
+                                "hscode": "",
+                                "invoiceNo": "21",
+                                "itemName": "DOOA0001",
+                                "itemNo": "DO-0625-A0001",
+                                "lineNo": "10",
+                                "organizationAddressCollection": null,
+                                "packageUnit": "PCS",
+                                "poOrderCode": "",
+                                "poOrderItem": "",
+                                "quantity": 21,
+                                "remark": "",
+                                "saleOrderCode": "khly06250001",
+                                "totalCartons": 21,
+                                "totalPallets": 10,
+                                "volume": 21000000
+                            }
+                        ]
+                    },
+                    "orderType": "ROAD",
+                    "orgAddressCollection": null,
+                    "organizationAddressCollection": {
+                        "organizationAddress": [
+                            {
+                                "address": "77777777777777777",
+                                "addressType": "SHIPPER",
+                                "broker": "",
+                                "city": "北京市",
+                                "companyCode": "",
+                                "companyName": "12345678901234567890=",
+                                "contact": "Contactor20260312162113",
+                                "country": "中国",
+                                "customerAddressCode": "6009190715021135872-2",
+                                "district": "顺义区",
+                                "email": "777@163.com",
+                                "eorCountryNo": "",
+                                "eorNo": "",
+                                "fax": "",
+                                "importer": "",
+                                "mobile": "",
+                                "mobileAreaCode": "86",
+                                "phone": "15837394825",
+                                "postcode": "777",
+                                "regionCode": "SCT106642",
+                                "state": "北京市",
+                                "town": "",
+                                "vatCountryNo": "",
+                                "vatNo": ""
+                            },
+                            {
+                                "address": "四川省成都市武侯区石羊场街道新街社区(南区)新街社区南区428号",
+                                "addressType": "CONSIGNEE",
+                                "broker": "",
+                                "city": "成都市",
+                                "companyCode": "",
+                                "companyName": "荣耀成都市哦",
+                                "contact": "Cfk",
+                                "country": "中国",
+                                "customerAddressCode": "6009190715021135872-2",
+                                "district": "武侯区",
+                                "email": "777@163.com",
+                                "eorCountryNo": "",
+                                "eorNo": "",
+                                "fax": "",
+                                "importer": "",
+                                "mobile": "",
+                                "mobileAreaCode": "86",
+                                "phone": "15837394825",
+                                "postcode": "777",
+                                "regionCode": "SCI105701",
+                                "state": "成都市",
+                                "town": "",
+                                "vatCountryNo": "",
+                                "vatNo": ""
+                            }
+                        ]
+                    },
+                    "partsCartonNum": 0,
+                    "remark": "",
+                    "requiredArrivalTime": "",
+                    "requiredPickupTime": "20260602081056",
+                    "serviceType": "PTP",
+                    "totalGrossWeight": 21,
+                    "totalNetWeight": 0,
+                    "totalVolume": 21000000,
+                    "transType": "DOMESTIC",
+                    "valueAddedServiceCollection": {
+                        "valueAddedService": [
+                            {
+                                "type": "supportValue",
+                                "value": false
+                            },
+                            {
+                                "type": "speedWay",
+                                "value": false
+                            },
+                            {
+                                "type": "load",
+                                "value": false
+                            },
+                            {
+                                "type": "unload",
+                                "value": false
+                            },
+                            {
+                                "type": "urgent",
+                                "value": false
+                            },
+                            {
+                                "type": "POD",
+                                "value": false
+                            }
+                        ]
+                    },
+                    "wholeCartonNum": 21,
+                    "wholePalletNum": 10
+                }
+            ]
+        }
+    },
+    "docDT": 1721011863757,
+    "docId": "1f2c9af6-4580-453b-a933-2dce76b6b713",
+    "docType": "",
+    "encoding": "",
+    "msgCatg": "",
+    "msgType": "OMS_TRANSPORT_DO",
+    "processId": "",
+    "receiverId": "IDEAS2",
+    "ref1": "",
+    "ref2": "",
+    "ref3": "",
+    "ref4": "",
+    "ref5": "",
+    "senderId": "JUSLINK",
+    "version": "",
+    "warehouseCode": ""
+}

@@ -1,0 +1,21 @@
+cases:
+  - name: 正常下单_单明细
+    template: oms_transport_do_minimal.json
+    detail_count: 1
+    expect:
+      status_code: 200
+
+  - name: 正常下单_3明细
+    template: oms_transport_do_minimal.json
+    detail_count: 3
+    expect:
+      status_code: 200
+      response_time_max: 60
+
+  - name: 缺少必填字段_consignor
+    template: oms_transport_do_minimal.json
+    detail_count: 1
+    overrides:
+      data.orderList.orderInfo.0.consignor: ""
+    expect:
+      status_code: 200
